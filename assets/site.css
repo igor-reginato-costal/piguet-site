@@ -545,8 +545,8 @@ footer { background:var(--forest); color:#f5f1e8; }
 .founder-list p{margin-top:4px;color:var(--muted);font-size:.96rem;line-height:1.4}
 .founder-portrait{display:block;position:relative;overflow:hidden;width:var(--portrait-size);aspect-ratio:1;margin:0 auto 12px}
 .founder-portrait img{position:absolute;top:0;left:50%;width:auto;height:176%;max-width:none;transform:translate(-50%,-12%);filter:grayscale(1) contrast(.79) brightness(1.2)}
-.founder-portrait img[src$="luiz-junior.png"]{transform:translate(-46%,-15%)}
-.founder-portrait img[src$="igor-reginato.png"]{transform:translate(-49%,-17%)}
+.founder-list li:nth-child(2) .founder-portrait img{transform:translate(-46%,-15%)}
+.founder-list li:nth-child(3) .founder-portrait img{transform:translate(-49%,-17%)}
 .founders-story{scroll-margin-top:32px;width:min(calc(100% - 2 * var(--gutter)),68ch);margin-inline:auto}
 .founders-story h3{font:300 var(--title-size)/1.22 var(--light)}
 .founders-story>div{margin-top:14px}
