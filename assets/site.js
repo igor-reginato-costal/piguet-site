@@ -338,13 +338,13 @@ if (form) {
     const selected = visit && consent?.checked ?
       [visit.nome && !name ? visit.nome : "", ...[visit.imovel, visit.estilo, ...visit.paletas].filter(v => v !== "Todos").map(preferenceLabel)].filter(v => v && v !== "Todos").join(" · ") : "";
     const reference = study.value && copy("Gostaria de conversar sobre o estudo ", "I’d like to discuss the design study ") + study.selectedOptions[0].textContent + ".";
-    return [copy("Olá, equipe Piguet.", "Hello, Piguet team."), name && copy("Meu nome é ", "My name is ") + name + ".", stage, reference, selected && copy("Minhas preferências: ", "My preferences: ") + selected, note]
+    return [copy("Olá, equipe piguet.", "Hello, piguet team."), name && copy("Meu nome é ", "My name is ") + name + ".", stage, reference, selected && copy("Minhas preferências: ", "My preferences: ") + selected, note]
       .filter(Boolean).join("\n\n");
   }
   form.addEventListener("submit", event => {
     event.preventDefault();
     const body = encodeURIComponent(message());
-    window.location.href = "mailto:" + address + "?subject=" + encodeURIComponent(copy("Primeira conversa com a Piguet", "My project inquiry for Piguet")) + "&body=" + body;
+    window.location.href = "mailto:" + address + "?subject=" + encodeURIComponent(copy("Primeira conversa com a piguet", "My project inquiry for piguet")) + "&body=" + body;
     feedback.textContent = copy("Revise e envie pelo seu aplicativo de e-mail. Você também pode copiar a mensagem e usar seu webmail.", "Review and send the draft in your email app. You can also copy it into your webmail.");
   });
   document.getElementById("copy").addEventListener("click", async () => {
