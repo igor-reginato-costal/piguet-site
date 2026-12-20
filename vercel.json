@@ -2,6 +2,26 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/a-pigue/",
+      "destination": "/a-piguet/",
+      "permanent": true
+    },
+    {
+      "source": "/a-pigue/index.html",
+      "destination": "/a-piguet/",
+      "permanent": true
+    },
+    {
+      "source": "/en/a-pigue/",
+      "destination": "/en/a-piguet/",
+      "permanent": true
+    },
+    {
+      "source": "/en/a-pigue/index.html",
+      "destination": "/en/a-piguet/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
