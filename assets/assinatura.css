@@ -3,14 +3,14 @@
   position: relative;
   vertical-align: -.29em;
   width: 3.15em;
-  aspect-ratio: 670 / 300;
+  aspect-ratio: 732 / 300;
 }
 .pigue-lettering::before {
   content: "";
   position: absolute;
   inset: 0;
   background: currentColor;
-  mask: url("/assets/pigue-tinta-compacta.svg") center / contain no-repeat;
+  mask: url("/assets/piguet-tinta-compacta.svg") center / contain no-repeat;
 }
 .pigue-lettering > span {
   position: absolute;
@@ -27,7 +27,7 @@
   vertical-align: middle;
 }
 .mast nav .pigue-lettering::before {
-  mask-image: url("/assets/pigue-claro-compacto.svg");
+  mask-image: url("/assets/piguet-branco-compacta.svg");
 }
 .kicker .pigue-lettering { width: 96px; vertical-align: -.65em; }
 .arrival-letter > .kicker .pigue-lettering {
@@ -35,7 +35,7 @@
   vertical-align: middle;
 }
 .arrival-letter > .kicker .pigue-lettering::before {
-  mask-image: url("/assets/pigue-tinta-pequena.svg");
+  mask-image: url("/assets/piguet-tinta-pequena.svg");
 }
 p:not(.kicker) .pigue-lettering {
   width: 2.85em;
@@ -44,5 +44,5 @@ p:not(.kicker) .pigue-lettering {
 }
 p:not(.kicker) .pigue-lettering::before {
   inset: auto 0 -.43em;
-  aspect-ratio: 670 / 300;
+  aspect-ratio: 732 / 300;
 }
